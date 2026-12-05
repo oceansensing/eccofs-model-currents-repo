@@ -1,0 +1,21 @@
+{
+ "schema": 1,
+ "product": "cur-eccofs-bottom",
+ "title": "ECCOFS bottom currents",
+ "fate": "fresh",
+ "reason": null,
+ "checked": "2026-12-05T19:47:54Z",
+ "updated": "2026-12-05T07:49:55Z",
+ "hour": "2026-12-05T00:00:00Z",
+ "modelRun": "2026-12-01T00:00:00Z",
+ "source": "NOAA NOS ECCOFS",
+ "hours": [
+  "2026-12-05T00:00:00Z"
+ ],
+ "files": {
+  "cur-eccofs-bottom.json": {
+   "bytes": 20826346,
+   "sha256": "224efed7ab002995fbaf83de31320954479f8f140a82beef988ef336e9a460a0"
+  }
+ }
+}
