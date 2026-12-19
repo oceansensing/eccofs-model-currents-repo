@@ -1,0 +1,30 @@
+{
+ "schema": 1,
+ "product": "cur-eccofs-50m",
+ "title": "ECCOFS currents at 50 m",
+ "fate": "fresh",
+ "reason": null,
+ "checked": "2026-12-19T10:48:55Z",
+ "updated": "2026-12-19T10:48:55Z",
+ "hour": "2026-12-19T12:00:00Z",
+ "modelRun": "2026-12-15T00:00:00Z",
+ "source": "NOAA NOS ECCOFS",
+ "hours": [
+  "2026-12-19T12:00:00Z"
+ ],
+ "files": {
+  "cur-eccofs-50m.json": {
+   "bytes": 21889450,
+   "sha256": "cafadef90e66ddb1445f3f877d98cf5e1fab5a5c0bcc35ba7526fefd0b54e06b"
+  },
+  "cur-eccofs-50m.v20261219T0900Z.json": {
+   "bytes": 21847226
+  },
+  "cur-eccofs-50m.v20261219T1200Z.json": {
+   "bytes": 21883552
+  },
+  "cur-eccofs-50m.v20261221T1200Z.json": {
+   "bytes": 21925794
+  }
+ }
+}
