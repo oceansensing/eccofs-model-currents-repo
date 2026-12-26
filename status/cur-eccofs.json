@@ -1,0 +1,28 @@
+{
+ "schema": 1,
+ "product": "cur-eccofs",
+ "title": "ECCOFS surface currents",
+ "fate": "fresh",
+ "reason": null,
+ "checked": "2026-12-26T22:50:28Z",
+ "began": "2026-12-26T22:45:48Z",
+ "updated": "2026-12-26T22:50:28Z",
+ "hour": "2026-12-27T00:00:00Z",
+ "modelRun": "2026-12-20T00:00:00Z",
+ "source": "NOAA NOS ECCOFS",
+ "hours": [
+  "2026-12-27T00:00:00Z"
+ ],
+ "files": {
+  "cur-eccofs.json": {
+   "bytes": 21902873,
+   "sha256": "bfc10308c1d181ee50a0d85ce86c0cb8c007592fe8d709e481bde4a32ec96a30"
+  },
+  "cur-eccofs.v20261226T2100Z.json": {
+   "bytes": 21959397
+  },
+  "cur-eccofs.v20261227T0000Z.json": {
+   "bytes": 21898999
+  }
+ }
+}
