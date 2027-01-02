@@ -1,0 +1,25 @@
+{
+ "schema": 1,
+ "product": "cur-eccofs-avg200m",
+ "title": "ECCOFS currents averaged over the top 200 m",
+ "fate": "fresh",
+ "reason": null,
+ "checked": "2027-01-02T19:49:56Z",
+ "began": "2027-01-02T19:45:38Z",
+ "updated": "2027-01-02T08:03:47Z",
+ "hour": "2027-01-02T00:00:00Z",
+ "modelRun": "2026-12-29T00:00:00Z",
+ "source": "NOAA NOS ECCOFS",
+ "hours": [
+  "2027-01-02T00:00:00Z"
+ ],
+ "files": {
+  "cur-eccofs-avg200m.json": {
+   "bytes": 21633668,
+   "sha256": "36ceb51253e2ef1e1e705ad5c97e44734e6b8a8a79f26cdb78eb206420813acc"
+  },
+  "cur-eccofs-avg200m.v20270102T0000Z.json": {
+   "bytes": 21632694
+  }
+ }
+}
